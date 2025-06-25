@@ -5,6 +5,8 @@ import pandas as pd
 from dataclasses import dataclass
 import json
 import os
+import websockets
+import asyncio
 
 
 class Inventory:
@@ -43,13 +45,21 @@ class Inventory:
         name = self.get_name(number)
         self.objects[number] = name
         print(f"Registered '{name}'")
+        self.save()
 
 
-def main():
-    inv = Inventory()
-    inv.register_object("1901905")
-    inv.register_object("19019046")
+inv = Inventory()
+
+
+async def callback(websocket):
+    async for message in websocket:
+        inv.register_object(message)
+
+
+async def main():
+    async with websockets.serve(callback, "0.0.0.0", 1337):
+        await asyncio.Future()
 
 
 if __name__ == "__main__":
-    main()
+    asyncio.run(main())
