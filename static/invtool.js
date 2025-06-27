@@ -43,6 +43,3 @@ const qr_callback_success = (item_id, _) => {
         }
     }));
 };
-
-qr_callback_success("190190", undefined);
-qr_callback_success("1901905", undefined);
