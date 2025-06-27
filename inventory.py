@@ -1,6 +1,7 @@
 import pandas as pd
 import json
 import os
+import time
 
 
 class Inventory:
@@ -29,17 +30,27 @@ class Inventory:
                 ].values[0]
             )
         except IndexError:
-            return input(f"Name for '{number}': ")
+            if number in self.objects.keys():
+                return self.objects[number]["name"]
+            return None
 
-    def register_object(self, number):
+    def register_object(self, number, name=None):
         if number in self.objects.keys():
             print(f"Already registered {number}!")
             return
 
-        name = self.get_name(number)
-        self.objects[number] = name
+        if name is None:
+            name = self.get_name(number)
+
+        self.objects[number] = {
+            "name": name,
+            "time_registered": time.time(),
+        }
         print(f"Registered '{name}'")
         self.save()
+
+    def get_item(self, number):
+        return {number: self.objects[number]}
 
     def get_item_count(self):
         return len(self.objects)
