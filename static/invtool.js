@@ -31,8 +31,6 @@ const config = {
     defaultZoomValueIfSupported: 2.2,
 };
 
-const scanner = new Html5QrcodeScanner("reader", config, false);
-
 const qr_callback_success = (item_id, _) => {
     fetch(`/itemname/${item_id}`).then((resp) => resp.json().then((r) => {
         if (r.name === null) {
@@ -43,3 +41,7 @@ const qr_callback_success = (item_id, _) => {
         }
     }));
 };
+
+const scanner = new Html5QrcodeScanner("reader", config, false);
+scanner.render(qr_callback_success);
+scanner.applyVideoConstraints({focusMode: "continuous"});
