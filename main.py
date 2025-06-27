@@ -4,6 +4,7 @@ from inventory import Inventory
 
 from flask import Flask, redirect
 from flask_restful import Resource, Api, reqparse
+import os
 
 app = Flask(__name__)
 api = Api(app)
@@ -46,5 +47,19 @@ api.add_resource(GetCount, "/stats")
 api.add_resource(Item, "/item/<item_id>")
 api.add_resource(ItemName, "/itemname/<item_id>")
 
+
+def env_or_default(envvar: str, default: str):
+    if envvar in os.environ:
+        return os.environ[envvar]
+    else:
+        return default
+
+
 if __name__ == "__main__":
+    host = env_or_default("FLASK_HOST", "127.0.0.1")
+    port = env_or_default("FLASK_PORT", "5000")
+    app.run(
+        host=host,
+        port=int(port),
+    )
     app.run(debug=True)
