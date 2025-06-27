@@ -1,12 +1,6 @@
-#!/usr/bin/env python3
-
-from sys import argv
 import pandas as pd
-from dataclasses import dataclass
 import json
 import os
-import websockets
-import asyncio
 
 
 class Inventory:
@@ -47,19 +41,5 @@ class Inventory:
         print(f"Registered '{name}'")
         self.save()
 
-
-inv = Inventory()
-
-
-async def callback(websocket):
-    async for message in websocket:
-        inv.register_object(message)
-
-
-async def main():
-    async with websockets.serve(callback, "0.0.0.0", 1337):
-        await asyncio.Future()
-
-
-if __name__ == "__main__":
-    asyncio.run(main())
+    def get_item_count(self):
+        return len(self.objects)
