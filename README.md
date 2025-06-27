@@ -1,18 +1,12 @@
 # invtool
 
-websocketing
+~~websocketing~~ RESTing
 
 ## required packages
 
 ### arch-based:
-- python3
 
-`yay -S nodejs-live-server python-pandas python-openpyxl python-websockets`
-
-### not arch:
-- python3, pip, npm
-
-`pip install pandas openpyxl websockets && npm live-server`
+`poetry install --no-root`
 
 ## setup
 
@@ -20,9 +14,9 @@ just run `make` and make sure to copy the xlsx into the folder
 
 ## inv'ing
 
-start the python websocket `./invtool.py`
+navigate your mobile device to whereever the server is hosted
 
-connect your mobile device as websocket client (how?)
+scan
 
 ???
 
