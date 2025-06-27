@@ -42,6 +42,24 @@ const qr_callback_success = (item_id, _) => {
     }));
 };
 
-const scanner = new Html5QrcodeScanner("reader", config, false);
-scanner.render(qr_callback_success);
-scanner.applyVideoConstraints({focusMode: "continuous"});
+// const scanner = new Html5QrcodeScanner("reader", config, false);
+// scanner.render(qr_callback_success);
+// scanner.applyVideoConstraints({focusMode: "continuous"});
+
+Quagga.init({
+    inputStream : {
+      name : "Live",
+      type : "LiveStream",
+      target: document.querySelector('#yourElement')    // Or '#yourElement' (optional)
+    },
+    decoder : {
+      readers : ["code_128_reader"]
+    }
+  }, function(err) {
+      if (err) {
+          console.log(err);
+          return
+      }
+      console.log("Initialization finished. Ready to start");
+      Quagga.start();
+  });
