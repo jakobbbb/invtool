@@ -1,3 +1,5 @@
+let registered = [];
+
 const register_name = (item_id, name) => {
     if (name == null || name == undefined || name == "") {
         return;
@@ -8,7 +10,8 @@ const register_name = (item_id, name) => {
         body: JSON.stringify({name: name})
     }).then((resp) => resp.json().then((r) => {
         console.log(r);
-        alert(`Registered '${r[item_id].name}'`);
+        alert(`Registered '${r[item_id].name}' ${item_id}`);
+        registered.push(item_id);
     }));
 };
 
@@ -19,7 +22,8 @@ const register_item = (item_id) => {
         body: JSON.stringify({item_id: item_id})
     }).then((resp) => resp.json().then((r) => {
         console.log(r);
-        alert(`Registered '${r[item_id].name}'`);
+        alert(`Registered '${r[item_id].name}' ${item_id}`);
+        registered.push(item_id);
     }));
 };
 
@@ -38,6 +42,11 @@ const qr_callback_success = (item_id, _) => {
     if (!/^\d{7}$/.test(item_id)) {
         return;
     }
+    if (registered.includes(item_id)) {
+        alert("Already registered :)");
+        return;
+    }
+
     fetch(`/itemname/${item_id}`).then((resp) => resp.json().then((r) => {
         if (r.name === null) {
             const name = prompt(`Enter a name for ${item_id}:`);
