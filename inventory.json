@@ -602,5 +602,109 @@
     "1800209": {
         "name": "Server / SysGen / SYS-4028GR-TRT2/Supermicro SuperServer",
         "time_registered": 1751296297.1692607
+    },
+    "1200854": {
+        "name": "Bewegungssensor / Microsoft / Xbox 360 Kinect",
+        "time_registered": 1751296669.924057
+    },
+    "1501725": {
+        "name": "Sensor / Microsoft / MS Xbox One Kinect",
+        "time_registered": 1751296745.2937284
+    },
+    "1200853": {
+        "name": "Bewegungssensor / Microsoft / Xbox 360 Kinect",
+        "time_registered": 1751296786.2897205
+    },
+    "0900461": {
+        "name": "Beamer / Canon / XEED WUX10",
+        "time_registered": 1751296814.5088074
+    },
+    "0900365": {
+        "name": "Beamer / Canon / XEED WUX10",
+        "time_registered": 1751296860.335464
+    },
+    "1101256": {
+        "name": "Alu-Box 80 L / Enders / 69,4x45,7x31,5cm",
+        "time_registered": 1751297043.1829443
+    },
+    "1002968": {
+        "name": "3D-Geometriescanner / Mikroscan 3D / MicroScribe 6G2LX",
+        "time_registered": 1751297131.8965015
+    },
+    "1501726": {
+        "name": "Sensor / Microsoft / MS Xbox One Kinect",
+        "time_registered": 1751297321.8490639
+    },
+    "1501727": {
+        "name": "Sensor / Microsoft / MS Xbox One Kinect",
+        "time_registered": 1751297373.969056
+    },
+    "1301573": {
+        "name": "3D-Kamera Kinect / Microsoft / Direct MS 220 V PSU",
+        "time_registered": 1751297445.8411353
+    },
+    "1301572": {
+        "name": "3D-Kamera Kinect / Microsoft / Direct MS 220 V PSU",
+        "time_registered": 1751297483.6931746
+    },
+    "1601115": {
+        "name": "Sensor / Microsoft / MS Xbox One Kinect",
+        "time_registered": 1751297568.9971912
+    },
+    "0400325": {
+        "name": "Hei\u00dfluftgebl\u00e4se",
+        "time_registered": 1751297836.8211675
+    },
+    "1201492": {
+        "name": "Sensor / Microsoft / X3 Kinect",
+        "time_registered": 1751297943.5880587
+    },
+    "1101075": {
+        "name": "Bewegungssteuerung / Xbox 360",
+        "time_registered": 1751298056.3474498
+    },
+    "1200862": {
+        "name": "Bewegungssensor / Microsoft / X3 Kinect",
+        "time_registered": 1751298085.0260086
+    },
+    "1101074": {
+        "name": "Bewegungssteuerung / Xbox 360",
+        "time_registered": 1751298111.8989644
+    },
+    "1200857": {
+        "name": "Bewegungssensor / Microsoft / Xbox 360 Kinect",
+        "time_registered": 1751298141.5610855
+    },
+    "1101077": {
+        "name": "Bewegungssteuerung / Xbox 360",
+        "time_registered": 1751298163.0106657
+    },
+    "1200855": {
+        "name": "Bewegungssensor / Microsoft / Xbox 360 Kinect",
+        "time_registered": 1751298183.3717651
+    },
+    "1201491": {
+        "name": "Sensor / Microsoft / X3 Kinect",
+        "time_registered": 1751298201.6221929
+    },
+    "1004530": {
+        "name": "Bewegungssteuerung / Xbox 360",
+        "time_registered": 1751298247.8550093
+    },
+    "1200858": {
+        "name": "Bewegungssensor / Microsoft / Xbox 360 Kinect",
+        "time_registered": 1751298267.0814915
+    },
+    "1201490": {
+        "name": "Sensor / Microsoft / X3 Kinect",
+        "time_registered": 1751298290.8055186
+    },
+    "1101076": {
+        "name": "Bewegungssteuerung / Xbox 360",
+        "time_registered": 1751298349.8921633
+    },
+    "1200856": {
+        "name": "Bewegungssensor / Microsoft / Xbox 360 Kinect",
+        "time_registered": 1751298377.070962
     }
 }
