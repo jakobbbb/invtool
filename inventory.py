@@ -52,6 +52,8 @@ class Inventory:
     def delete_object(self, number):
         if number not in self.objects.keys():
             return False
+
+        print(f"Deleted {number}")
         self.objects.pop(number)
         return True
 

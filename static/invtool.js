@@ -11,7 +11,7 @@ const register_name = (item_id, name) => {
     }).then((resp) => resp.json().then((r) => {
         console.log(r);
         alert(`Registered '${r[item_id].name}' ${item_id}`);
-        registered.push(item_id);
+        registered.push({"id": item_id, "name": name});
         update_stats();
     }));
 };
@@ -24,7 +24,19 @@ const register_item = (item_id) => {
     }).then((resp) => resp.json().then((r) => {
         console.log(r);
         alert(`Registered '${r[item_id].name}' ${item_id}`);
-        registered.push(item_id);
+        registered.push({"id": item_id, "name": r[item_id].name});
+        update_stats();
+    }));
+};
+
+const delete_item = (item_id) => {
+    fetch(`/item/${item_id}`, {
+        method: "DELETE",
+        headers: {"Content-type": "application/json"},
+    }).then((resp) => resp.json().then((r) => {
+        console.log(r);
+        alert(`Deleted '${r[item_id].name}' ${item_id}`);
+        registered.pop();
         update_stats();
     }));
 };
@@ -35,6 +47,14 @@ const update_stats = () => {
         document.getElementById("footer").innerHTML =
             ` &mdash; <b>${count}</b> items registered!`;
     }));
+    if (registered.length > 0) {
+        document.getElementById("delete").innerHTML =
+            "delete "
+            + registered[registered.length - 1]["name"]
+            + " ("
+            + registered[registered.length - 1]["id"]
+            + ")";
+    }
 };
 
 
@@ -53,9 +73,10 @@ const qr_callback_success = (item_id, _) => {
     if (!/^\d{7}$/.test(item_id)) {
         return;
     }
-    if (registered.includes(item_id)) {
-        alert("Already registered :)");
-        return;
+    for (const r of registered) {
+        if (r.id === item_id) {
+            return;
+        }
     }
 
     fetch(`/itemname/${item_id}`).then((resp) => resp.json().then((r) => {
@@ -70,6 +91,10 @@ const qr_callback_success = (item_id, _) => {
 
 document.getElementById("manual-entry").addEventListener("click", (_) => {
     qr_callback_success(prompt("Number"), _);
+});
+
+document.getElementById("delete").addEventListener("click", (_) => {
+    fetch
 });
 
 update_stats();
