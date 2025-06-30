@@ -12,6 +12,7 @@ const register_name = (item_id, name) => {
         console.log(r);
         alert(`Registered '${r[item_id].name}' ${item_id}`);
         registered.push(item_id);
+        update_stats();
     }));
 };
 
@@ -24,8 +25,18 @@ const register_item = (item_id) => {
         console.log(r);
         alert(`Registered '${r[item_id].name}' ${item_id}`);
         registered.push(item_id);
+        update_stats();
     }));
 };
+
+const update_stats = () => {
+    fetch(`/stats`).then((resp) => resp.json().then((r) => {
+        let count = r["count"];
+        document.getElementById("footer").innerHTML =
+            ` &mdash; <b>${count}</b> items registered!`;
+    }));
+};
+
 
 const config = {
     fps: 10,
@@ -61,6 +72,8 @@ document.getElementById("manual-entry").addEventListener("click", (_) => {
     qr_callback_success(prompt("Number"), _);
 });
 
+update_stats();
 const scanner = new Html5QrcodeScanner("reader", config, false);
 scanner.render(qr_callback_success);
 scanner.applyVideoConstraints({focusMode: "continuous"});
+setInterval(update_stats, 2500);
