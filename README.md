@@ -1,23 +1,34 @@
 # invtool
 
-~~websocketing~~ RESTing
+little tool for taking inventory at bauhaus uni
 
-## required packages
+![](https://gist.githubusercontent.com/jakobbbb/c34eab041dffaa352166e2d7d49a4b5e/raw/0fd3d2bc1ed5d9392c32d2b68b6a2ab5477f5073/invtool.webp)
 
-### arch-based:
+## dependencies
 
-`poetry install --no-root`
+```
+poetry install --no-root
+```
+
+Names for items that were registered the last time inventory was taken
+are read from
+`BUW VR Inventar 43305000 - 20-10-2023.xlsx`, which must be placed at
+the project root, i.e. the same directory as this README file.
 
 ## setup
 
-just run `make` and make sure to copy the xlsx into the folder
+Just run `make`.  This will generate a self-signed cert and start the
+server with `gunicorn`.
 
 ## inv'ing
 
-navigate your mobile device to whereever the server is hosted
+Navigate your mobile device browser to whereever the server is hosted,
+something like `https://172.22.42.69:8000/`.  It's best to host on a
+device connected to eduroam, as that'll allow other devices within
+eduroam to access the server.
 
-scan
+Scan
 
 ???
 
-pofit
+Profit
