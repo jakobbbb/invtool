@@ -49,6 +49,12 @@ class Inventory:
         print(f"Registered '{name}'")
         self.save()
 
+    def delete_object(self, number):
+        if number not in self.objects.keys():
+            return False
+        self.objects.pop(number)
+        return True
+
     def get_item(self, number):
         return {number: self.objects[number]}
 

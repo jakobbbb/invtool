@@ -42,6 +42,9 @@ class ItemName(Resource):
         inv.register_object(item_id, args["name"])
         return inv.get_item(item_id)
 
+    def delete(self, item_id):
+        return {"deleted", inv.delete_object(item_id)}
+
 
 api.add_resource(GetCount, "/stats")
 api.add_resource(Item, "/item/<item_id>")

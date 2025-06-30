@@ -1,8 +1,4 @@
 {
-    "1601178": {
-        "name": "3D-Mouse / 3Dconnexion / SpaceNavigator",
-        "time_registered": 1751275514.2159345
-    },
     "9902543": {
         "name": "Tischgestell+Platte / Eiermann / 1350x780x660 schwarz wei\u00df",
         "time_registered": 1751275558.079522
@@ -11,12 +7,16 @@
         "name": "Monitor mit Netzteil / 27\" wei\u00df / LG 27UP85NP",
         "time_registered": 1751275642.9324424
     },
-    "1901905": {
-        "name": "Workstation / CENTURON / 10x3.5 GHz 128GB RAM",
-        "time_registered": 1751275699.1884313
-    },
     "2300293": {
         "name": "Drehstuhl / Sedus / se:motion t\u00fcrkisblau",
         "time_registered": 1751275769.5804749
+    },
+    "1901905": {
+        "name": "Workstation / CENTURON / 10x3.5 GHz 128GB RAM",
+        "time_registered": 1751276323.7378163
+    },
+    "1601178": {
+        "name": "3D-Mouse / 3Dconnexion / SpaceNavigator",
+        "time_registered": 1751276336.2538798
     }
 }
