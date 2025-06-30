@@ -65,7 +65,7 @@ const update_stats = () => {
 
 const config = {
     fps: 10,
-    qrbox: { width: 2 * 250, height: 2 * 50 },
+    qrbox: { width: 1.5 * 250, height: 1.5 * 50 },
     useBarCodeDetectorIfSupported: true,
     verbose: true,
     focusMode: "continuous",

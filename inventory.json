@@ -170,5 +170,437 @@
     "0200028": {
         "name": "Boxen / 1 Paar",
         "time_registered": 1751288801.8829987
+    },
+    "1901903": {
+        "name": "Workstation / CENTURON / 10x3.5 GHz 128GB RAM",
+        "time_registered": 1751290524.8977408
+    },
+    "1300808": {
+        "name": "mobiles Klimager\u00e4t",
+        "time_registered": 1751290636.1396654
+    },
+    "1002341": {
+        "name": "Monitor / DELL / 27 Zoll",
+        "time_registered": 1751290664.4722328
+    },
+    "1502189": {
+        "name": "GPU-Server / Supermicro / Intel Xeon E5-2687W v3",
+        "time_registered": 1751290723.3818843
+    },
+    "1800207": {
+        "name": "Server / SysGen / SYS-7049GP-TRT Supermicro",
+        "time_registered": 1751290799.4804335
+    },
+    "1901901": {
+        "name": "Workstation / CENTURON / 10x3.5 GHz 128GB RAM",
+        "time_registered": 1751290808.3379476
+    },
+    "1900936": {
+        "name": "LG Monitor 32UD59",
+        "time_registered": 1751290858.4563046
+    },
+    "1601337": {
+        "name": "CPU-Server / Strato / 4500-X2ZA Dual-Xeon",
+        "time_registered": 1751290897.3623562
+    },
+    "1002107": {
+        "name": "Workstation / Happyware / BTO-System",
+        "time_registered": 1751291085.0105278
+    },
+    "1500981": {
+        "name": "Workstation / BTO-System",
+        "time_registered": 1751291093.747583
+    },
+    "1601156": {
+        "name": "SuperWorkstation / SysGen / Supermicro SYS-4028GR-TRT GPU-Knoten",
+        "time_registered": 1751291113.204493
+    },
+    "2200748": {
+        "name": "Monitor / LG / 27UP650-W",
+        "time_registered": 1751291150.2818763
+    },
+    "1800206": {
+        "name": "Server / SysGen / SYS-7049GP-TRT Supermicro",
+        "time_registered": 1751291162.7038686
+    },
+    "1800208": {
+        "name": "Server / SysGen / Supermicro GPU Super",
+        "time_registered": 1751291187.8508754
+    },
+    "1502208": {
+        "name": "Workstation / Supermicro / SuperChassis 732D4-903B",
+        "time_registered": 1751291250.7379272
+    },
+    "1501263": {
+        "name": "3D Monitor / Asus / ROG Swift PG278Q 27 Zoll",
+        "time_registered": 1751291301.433195
+    },
+    "1501419": {
+        "name": "Monitor / ACER / XB270HU  LED 27Zoll",
+        "time_registered": 1751291350.4824824
+    },
+    "1701222": {
+        "name": "Monitor / Asus / 27 Zoll PB277Q schwarz",
+        "time_registered": 1751291370.9494882
+    },
+    "2302201": {
+        "name": "LG Monitor 27UP85NP - W",
+        "time_registered": 1751291420.851377
+    },
+    "1500979": {
+        "name": "Workstation /  BTO-System",
+        "time_registered": 1751291459.2053196
+    },
+    "1800200": {
+        "name": "Workstation / SysGen / Supermicro BTO Workstation",
+        "time_registered": 1751291480.255657
+    },
+    "1800204": {
+        "name": "Workstation / SysGen / Supermicro BTO Workstation",
+        "time_registered": 1751291546.581754
+    },
+    "1800201": {
+        "name": "Workstation / SysGen / Supermicro BTO Workstation",
+        "time_registered": 1751291559.2326338
+    },
+    "1700173": {
+        "name": "Monitor / AOC / U2777PQU 27 Zoll TFT Display",
+        "time_registered": 1751291574.6521544
+    },
+    "0900421": {
+        "name": "Monitor / Samsung / 24 Zoll",
+        "time_registered": 1751291611.7061813
+    },
+    "1700355": {
+        "name": "SuperWorkstation + 2 Grafikkarte / SysGen / SUPERMICRO SYS-5038A-i",
+        "time_registered": 1751291625.3207924
+    },
+    "2200744": {
+        "name": "Monitor / LG / 27UP650-W",
+        "time_registered": 1751291638.413186
+    },
+    "1502195": {
+        "name": "Workstation / Supermicro / Intel Xeon E5-1650 v3",
+        "time_registered": 1751291667.70724
+    },
+    "0890023": {
+        "name": "Monitor / SAMSUNG / SyncMaster 245B",
+        "time_registered": 1751291683.6940644
+    },
+    "1201086": {
+        "name": "Personalcomputer / Happyware",
+        "time_registered": 1751291687.1796088
+    },
+    "1502192": {
+        "name": "Workstation / Supermicro / Intel Xeon E5-1650 v3",
+        "time_registered": 1751291705.1113036
+    },
+    "0502380": {
+        "name": "Lese- und Arbeitstisch / 2000x800x720 tiefschwarz wei\u00df",
+        "time_registered": 1751291713.3760436
+    },
+    "0700656": {
+        "name": "Flachbildschirm / Samsung / L 305 T",
+        "time_registered": 1751291728.2782667
+    },
+    "1901902": {
+        "name": "Workstation / CENTURON / 10x3.5 GHz 128GB RAM",
+        "time_registered": 1751291732.6016068
+    },
+    "1002338": {
+        "name": "Monitor / DELL / 27 Zoll",
+        "time_registered": 1751291749.92314
+    },
+    "1502194": {
+        "name": "Workstation / Supermicro / Intel Xeon E5-1650 v3",
+        "time_registered": 1751291787.222993
+    },
+    "1401684": {
+        "name": "Monitor / DELL / UltraSharp U2713H LED 69cm 27Zoll black",
+        "time_registered": 1751291867.4662988
+    },
+    "0902569": {
+        "name": "Schreibtisch wei\u00df mit Gestell schwarz / Eiermann",
+        "time_registered": 1751291943.2593122
+    },
+    "0290055": {
+        "name": "Seminartisch / braun",
+        "time_registered": 1751291983.8630576
+    },
+    "1401683": {
+        "name": "Monitor / DELL / UltraSharp U2713H LED 69cm 27Zoll black",
+        "time_registered": 1751292136.4027607
+    },
+    "9901423": {
+        "name": "Tisch grau",
+        "time_registered": 1751292138.749282
+    },
+    "2001844": {
+        "name": "VR-Brille / Oculus / Quest 2 256GB",
+        "time_registered": 1751292170.6643023
+    },
+    "9801705": {
+        "name": "Tisch grau gro\u00df ",
+        "time_registered": 1751292259.043998
+    },
+    "0502373": {
+        "name": "Lese- und Arbeitstisch / 2000x800x720 tiefschwarz wei\u00df",
+        "time_registered": 1751292267.2986834
+    },
+    "0502379": {
+        "name": "Lese- und Arbeitstisch / 2000x800x720 tiefschwarz wei\u00df",
+        "time_registered": 1751292533.8913672
+    },
+    "0502375": {
+        "name": "Lese- und Arbeitstisch / 2000x800x720 tiefschwarz wei\u00df",
+        "time_registered": 1751292568.7798088
+    },
+    "0502377": {
+        "name": "Lese- und Arbeitstisch / 2000x800x720 tiefschwarz wei\u00df",
+        "time_registered": 1751292591.8325584
+    },
+    "2200533": {
+        "name": "Stahlwerk Gabel-Hubwagen",
+        "time_registered": 1751292761.38173
+    },
+    "1801117": {
+        "name": "Hebeb\u00fchne / Mammut LT3HHM",
+        "time_registered": 1751292993.5328922
+    },
+    "2400892": {
+        "name": "Workstation dubaro / Glasgeh\u00e4use, RTX 4090",
+        "time_registered": 1751293067.912796
+    },
+    "2400894": {
+        "name": "Workstation dubaro / Glasgeh\u00e4use, RTX 4090",
+        "time_registered": 1751293162.9473393
+    },
+    "1501054": {
+        "name": "Kalibrierset Standard / Room calibration set Standard",
+        "time_registered": 1751293170.968918
+    },
+    "1502191": {
+        "name": "GPU-Server / Supermicro / Intel Xeon E5-2687W v3",
+        "time_registered": 1751293233.7344594
+    },
+    "1500982": {
+        "name": "CPU-Server / BTO-System",
+        "time_registered": 1751293245.3726757
+    },
+    "1004265": {
+        "name": "Serverschrank / 600x24HEx600",
+        "time_registered": 1751293266.7631738
+    },
+    "1701666": {
+        "name": "Fingertrackingsystem 2 / ART / Tactile",
+        "time_registered": 1751293276.5244653
+    },
+    "1701663": {
+        "name": "Raumkalibrierset 710 / ART",
+        "time_registered": 1751293404.096765
+    },
+    "2302012": {
+        "name": "Motorheber hydraulisch rot / engine crane 500kg / SX0101-4",
+        "time_registered": 1751293532.1567013
+    },
+    "0803057": {
+        "name": "Stewart Filmscreen ATM3M200DFS15",
+        "time_registered": 1751293544.7697906
+    },
+    "2200528": {
+        "name": "Plattformwagen, blau, pro-bau-tec 14021",
+        "time_registered": 1751293839.9154742
+    },
+    "1901849": {
+        "name": "Trackingmodul / Microsoft / Azure Kinect DK Developer Kit",
+        "time_registered": 1751294003.8767376
+    },
+    "1701656": {
+        "name": "Trackingsystem A / ART / Arttrack5 inkl. Zubeh\u00f6r/f=3.5mm",
+        "time_registered": 1751294028.8872516
+    },
+    "1701649": {
+        "name": "Trackingsystem A / ART / Arttrack5 inkl. Zubeh\u00f6r/f=3.5mm",
+        "time_registered": 1751294112.6391094
+    },
+    "1901847": {
+        "name": "Trackingmodul / Microsoft / Azure Kinect DK Developer Kit",
+        "time_registered": 1751294114.7277274
+    },
+    "1901846": {
+        "name": "Trackingmodul / Microsoft / Azure Kinect DK Developer Kit",
+        "time_registered": 1751294162.8070393
+    },
+    "1701651": {
+        "name": "Trackingsystem A / ART / Arttrack5 inkl. Zubeh\u00f6r/f=3.5mm",
+        "time_registered": 1751294209.5677109
+    },
+    "1901844": {
+        "name": "Trackingmodul / Microsoft / Azure Kinect DK Developer Kit",
+        "time_registered": 1751294215.9065127
+    },
+    "1701655": {
+        "name": "Trackingsystem A / ART / Arttrack5 inkl. Zubeh\u00f6r/f=3.5mm",
+        "time_registered": 1751294249.8411572
+    },
+    "1901850": {
+        "name": "Trackingmodul / Microsoft / Azure Kinect DK Developer Kit",
+        "time_registered": 1751294260.8584461
+    },
+    "1701668": {
+        "name": "Trackingsystem B / ART / Arttrack5 inkl. Zubeh\u00f6r/f=3.5mm",
+        "time_registered": 1751294283.700999
+    },
+    "1901843": {
+        "name": "Trackingmodul / Microsoft / Azure Kinect DK Developer Kit",
+        "time_registered": 1751294307.9476867
+    },
+    "1501124": {
+        "name": "Trackingkamera incl. accessory / Arttracks5 f=3,5mm",
+        "time_registered": 1751294308.9401612
+    },
+    "1701658": {
+        "name": "Trackingsystem A / ART / Arttrack5 inkl. Zubeh\u00f6r/f=3.5mm",
+        "time_registered": 1751294332.4322596
+    },
+    "1901852": {
+        "name": "Trackingmodul / Microsoft / Azure Kinect DK Developer Kit",
+        "time_registered": 1751294356.6937215
+    },
+    "1701645": {
+        "name": "Trackingsystem A / ART / Arttrack5 inkl. Zubeh\u00f6r/f=3.5mm",
+        "time_registered": 1751294371.7463355
+    },
+    "1701657": {
+        "name": "Trackingsystem A / ART / Arttrack5 inkl. Zubeh\u00f6r/f=3.5mm",
+        "time_registered": 1751294439.6085272
+    },
+    "1701654": {
+        "name": "Trackingsystem A / ART / Arttrack5 inkl. Zubeh\u00f6r/f=3.5mm",
+        "time_registered": 1751294483.4812355
+    },
+    "1701667": {
+        "name": "Trackingsystem B / ART / Arttrack5 inkl. Zubeh\u00f6r/f=3.5mm",
+        "time_registered": 1751294537.4792802
+    },
+    "1501119": {
+        "name": "Trackingkamera incl. accessory / Arttracks5 f=3,5mm",
+        "time_registered": 1751294579.6030827
+    },
+    "1701660": {
+        "name": "Trackingsystem A / ART / Arttrack5 inkl. Zubeh\u00f6r/f=3.5mm",
+        "time_registered": 1751294643.1968524
+    },
+    "1701644": {
+        "name": "Trackingsystem A / ART / Arttrack5 inkl. Zubeh\u00f6r/f=3.5mm",
+        "time_registered": 1751294740.5713966
+    },
+    "1701652": {
+        "name": "Trackingsystem A / ART / Arttrack5 inkl. Zubeh\u00f6r/f=3.5mm",
+        "time_registered": 1751294788.1843207
+    },
+    "2001709": {
+        "name": "digitales kontaktnachverfolgungsger\u00e4t BUW-TOR-017 ",
+        "time_registered": 1751294836.7202735
+    },
+    "2300240": {
+        "name": "3D-Brille / Digital Projection / 3D Glasses Edge High Speed + Tracker + RF Ermitter",
+        "time_registered": 1751294854.677479
+    },
+    "0400610": {
+        "name": "Analog-Digital Oszilloskop / HM",
+        "time_registered": 1751294859.1629193
+    },
+    "0102372": {
+        "name": "Flachbildschirm / SHARP / TFT LCD 16 Zoll",
+        "time_registered": 1751294967.3137002
+    },
+    "0102375": {
+        "name": "Flachbildschirm / SHARP / TFT LCD 16 Zoll",
+        "time_registered": 1751295012.6007795
+    },
+    "1701673": {
+        "name": "Raumkalibrierset / ART / Standard",
+        "time_registered": 1751295071.4602091
+    },
+    "1701650": {
+        "name": "Trackingsystem A / ART / Arttrack5 inkl. Zubeh\u00f6r/f=3.5mm",
+        "time_registered": 1751295098.5599
+    },
+    "1701670": {
+        "name": "Trackingsystem B / ART / Arttrack5 inkl. Zubeh\u00f6r/f=3.5mm",
+        "time_registered": 1751295107.9910107
+    },
+    "1701646": {
+        "name": "Trackingsystem A / ART / Arttrack5 inkl. Zubeh\u00f6r/f=3.5mm",
+        "time_registered": 1751295119.2536163
+    },
+    "1701671": {
+        "name": "Trackingsystem B / ART / Arttrack5 inkl. Zubeh\u00f6r/f=3.5mm",
+        "time_registered": 1751295139.3088062
+    },
+    "1701669": {
+        "name": "Trackingsystem B / ART / Arttrack5 inkl. Zubeh\u00f6r/f=3.5mm",
+        "time_registered": 1751295145.5623624
+    },
+    "1501122": {
+        "name": "Trackingkamera incl. accessory / Arttracks5 f=3,5mm",
+        "time_registered": 1751295158.1228158
+    },
+    "1501121": {
+        "name": "Trackingkamera incl. accessory / Arttracks5 f=3,5mm",
+        "time_registered": 1751295175.5033548
+    },
+    "1501049": {
+        "name": "Trackingkamera  incl. accessory / ARTTRACK5 f=3,5mm m. neuen ART Controller",
+        "time_registered": 1751295398.2792826
+    },
+    "1501048": {
+        "name": "Trackingkamera  incl. accessory / ARTTRACK5 f=3,5mm m. neuen ART Controller",
+        "time_registered": 1751295433.18901
+    },
+    "2300236": {
+        "name": "3D-Brille / Digital Projection / 3D Glasses Edge High Speed + Tracker + RF Ermitter",
+        "time_registered": 1751295454.7275245
+    },
+    "1501050": {
+        "name": "Trackingkamera  incl. accessory / ARTTRACK5 f=3,5mm m. neuen ART Controller",
+        "time_registered": 1751295466.850289
+    },
+    "1501126": {
+        "name": "Trackingkamera incl. accessory / Arttracks5 f=3,5mm",
+        "time_registered": 1751295487.4153345
+    },
+    "1501115": {
+        "name": "Trackingkamera incl. accessory / Arttracks5 f=4,5mm",
+        "time_registered": 1751295565.3192825
+    },
+    "1501113": {
+        "name": "Trackingkamera incl. accessory / Arttracks5 f=4,5mm",
+        "time_registered": 1751295653.7398303
+    },
+    "1501051": {
+        "name": "ART-Controller incl. accessories / kompatibel zu ARTTRACK1/2/3",
+        "time_registered": 1751295688.013134
+    },
+    "1701659": {
+        "name": "Trackingsystem A / ART / Arttrack5 inkl. Zubeh\u00f6r/f=3.5mm",
+        "time_registered": 1751295709.5640202
+    },
+    "1701653": {
+        "name": "Trackingsystem A / ART / Arttrack5 inkl. Zubeh\u00f6r/f=3.5mm",
+        "time_registered": 1751295763.6381073
+    },
+    "1701661": {
+        "name": "Controller / ART",
+        "time_registered": 1751295883.0511842
+    },
+    "1800210": {
+        "name": "Server / SysGen / SYS-4028GR-TRT2 Supermicro SuperServer",
+        "time_registered": 1751296260.8487437
+    },
+    "1800209": {
+        "name": "Server / SysGen / SYS-4028GR-TRT2/Supermicro SuperServer",
+        "time_registered": 1751296297.1692607
     }
 }
