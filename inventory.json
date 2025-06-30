@@ -146,5 +146,29 @@
     "2300308": {
         "name": "Drehstuhl / Sedus / se:motion rotorange",
         "time_registered": 1751287762.8111868
+    },
+    "1002340": {
+        "name": "Monitor / DELL / 27 Zoll",
+        "time_registered": 1751288575.4599583
+    },
+    "1701662": {
+        "name": "Netzwerk-Switch / ART / Netgear-Switch PoE+",
+        "time_registered": 1751288606.9026933
+    },
+    "1701672": {
+        "name": "Controller / ART",
+        "time_registered": 1751288632.500258
+    },
+    "0800446": {
+        "name": "Kalibrierset / A. R. T. Advanced Realtime Tracking GmbH /",
+        "time_registered": 1751288681.7272396
+    },
+    "0201261": {
+        "name": "Switch / NETGEAR /  ",
+        "time_registered": 1751288763.5600817
+    },
+    "0200028": {
+        "name": "Boxen / 1 Paar",
+        "time_registered": 1751288801.8829987
     }
 }
