@@ -22,7 +22,7 @@ const register_item = (item_id) => {
 
 const config = {
     fps: 10,
-    qrbox: { width: 2 * 250, height: 2 * 100 },
+    qrbox: { width: 2 * 250, height: 2 * 50 },
     useBarCodeDetectorIfSupported: false,
     verbose: true,
     focusMode: "continuous",
@@ -41,6 +41,10 @@ const qr_callback_success = (item_id, _) => {
         }
     }));
 };
+
+document.getElementById("manual-entry").addEventListener("click", (_) => {
+    qr_callback_success(prompt("Number"), _);
+});
 
 const scanner = new Html5QrcodeScanner("reader", config, false);
 scanner.render(qr_callback_success);
