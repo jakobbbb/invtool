@@ -29,6 +29,9 @@ class Item(Resource):
         inv.register_object(item_id)
         return self.get(item_id)
 
+    def delete(self, item_id):
+        return {"id": item_id, "deleted": inv.delete_object(item_id)}
+
 
 class ItemName(Resource):
     parser = reqparse.RequestParser()
@@ -41,9 +44,6 @@ class ItemName(Resource):
         args = self.parser.parse_args()
         inv.register_object(item_id, args["name"])
         return inv.get_item(item_id)
-
-    def delete(self, item_id):
-        return {"deleted", inv.delete_object(item_id)}
 
 
 api.add_resource(GetCount, "/stats")

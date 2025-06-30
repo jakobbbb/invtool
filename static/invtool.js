@@ -30,12 +30,17 @@ const register_item = (item_id) => {
 };
 
 const delete_item = (item_id) => {
+    console.log("delete");
     fetch(`/item/${item_id}`, {
         method: "DELETE",
         headers: {"Content-type": "application/json"},
     }).then((resp) => resp.json().then((r) => {
         console.log(r);
-        alert(`Deleted '${r[item_id].name}' ${item_id}`);
+        if (r["deleted"] === true) {
+            alert(`Deleted ${r["id"]}`);
+        } else {
+            alert(`Could not delete ${r["id"]}, oops.`);
+        }
         registered.pop();
         update_stats();
     }));
@@ -94,7 +99,7 @@ document.getElementById("manual-entry").addEventListener("click", (_) => {
 });
 
 document.getElementById("delete").addEventListener("click", (_) => {
-    fetch
+    delete_item(registered[registered.length - 1]["id"]);
 });
 
 update_stats();
