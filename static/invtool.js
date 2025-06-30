@@ -1,4 +1,7 @@
 const register_name = (item_id, name) => {
+    if (name == null || name == undefined || name == "") {
+        return;
+    }
     fetch(`/itemname/${item_id}`, {
         method: "PUT",
         headers: {"Content-type": "application/json"},
@@ -23,7 +26,7 @@ const register_item = (item_id) => {
 const config = {
     fps: 10,
     qrbox: { width: 2 * 250, height: 2 * 50 },
-    useBarCodeDetectorIfSupported: false,
+    useBarCodeDetectorIfSupported: true,
     verbose: true,
     focusMode: "continuous",
     showTorchButtonIfSupported: true,
@@ -32,6 +35,9 @@ const config = {
 };
 
 const qr_callback_success = (item_id, _) => {
+    if (!/^\d{7}$/.test(item_id)) {
+        return;
+    }
     fetch(`/itemname/${item_id}`).then((resp) => resp.json().then((r) => {
         if (r.name === null) {
             const name = prompt(`Enter a name for ${item_id}:`);

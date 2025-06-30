@@ -20,7 +20,7 @@ class Inventory:
 
     def save(self):
         with open(self.json_path, "w+") as f:
-            f.write(json.dumps(self.objects))
+            f.write(json.dumps(self.objects, indent=4))
 
     def get_name(self, number):
         try:
