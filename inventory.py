@@ -2,6 +2,7 @@ import pandas as pd
 import json
 import os
 import time
+import openpyxl
 
 
 class Inventory:
@@ -19,8 +20,15 @@ class Inventory:
         self.save()
 
     def save(self):
+        self.save_json()
+        self.save_xlsx()
+
+    def save_json(self):
         with open(self.json_path, "w+") as f:
             f.write(json.dumps(self.objects, indent=4))
+
+    def save_xlsx(self):
+        pass  # TODO
 
     def get_name(self, number):
         try:
