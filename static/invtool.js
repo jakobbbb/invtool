@@ -1,5 +1,14 @@
 let registered = [];
 
+const already_registered = (item_id) => {
+    for (const r of registered) {
+        if (r.id === item_id) {
+            return true;
+        }
+    }
+    return false;
+};
+
 const register_itemdata = (item_id, name, serial) => {
     if (name == null || name == undefined || name == "") {
         return;
@@ -10,6 +19,9 @@ const register_itemdata = (item_id, name, serial) => {
         body: JSON.stringify({name: name, serial: serial})
     }).then((resp) => resp.json().then((r) => {
         console.log(r);
+        if (already_registered(item_id)) {
+            return;
+        }
         alert(`Registered '${r[item_id].name}' ${item_id}`);
         registered.push({"id": item_id, "name": name});
         update_stats();
@@ -78,15 +90,16 @@ const qr_callback_success = (item_id, _) => {
     if (!/^\d{7}$/.test(item_id)) {
         return;
     }
-    for (const r of registered) {
-        if (r.id === item_id) {
-            return;
-        }
+    if (already_registered(item_id)) {
+        return;
     }
 
     fetch(`/itemdata/${item_id}`).then((resp) => resp.json().then((r) => {
         if (r.name === null) {
             const name = prompt(`Enter a name for ${item_id}:`);
+            if (name == null || name == undefined || name == "") {
+                return;
+            }
             const serial = prompt(`Optional serial number for ${name}:`);
             register_itemdata(item_id, name, serial);
         } else {
