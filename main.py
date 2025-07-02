@@ -35,7 +35,8 @@ class Item(Resource):
 
 class ItemData(Resource):
     parser = reqparse.RequestParser()
-    parser.add_argument("name", "serial")
+    parser.add_argument("name")
+    parser.add_argument("serial")
 
     def get(self, item_id):
         return {
