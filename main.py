@@ -33,22 +33,25 @@ class Item(Resource):
         return {"id": item_id, "deleted": inv.delete_object(item_id)}
 
 
-class ItemName(Resource):
+class ItemData(Resource):
     parser = reqparse.RequestParser()
-    parser.add_argument("name")
+    parser.add_argument("name", "serial")
 
     def get(self, item_id):
-        return {"name": inv.get_name(item_id)}
+        return {
+            "name": inv.get_name(item_id),
+            "serial": inv.get_serial(item_id),
+        }
 
     def put(self, item_id):
         args = self.parser.parse_args()
-        inv.register_object(item_id, args["name"])
+        inv.register_object(item_id, args["name"], args["serial"])
         return inv.get_item(item_id)
 
 
 api.add_resource(GetCount, "/stats")
 api.add_resource(Item, "/item/<item_id>")
-api.add_resource(ItemName, "/itemname/<item_id>")
+api.add_resource(ItemData, "/itemdata/<item_id>")
 
 
 def env_or_default(envvar: str, default: str):

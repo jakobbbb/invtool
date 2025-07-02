@@ -1,13 +1,13 @@
 let registered = [];
 
-const register_name = (item_id, name) => {
+const register_itemdata = (item_id, name, serial) => {
     if (name == null || name == undefined || name == "") {
         return;
     }
-    fetch(`/itemname/${item_id}`, {
+    fetch(`/itemdata/${item_id}`, {
         method: "PUT",
         headers: {"Content-type": "application/json"},
-        body: JSON.stringify({name: name})
+        body: JSON.stringify({name: name, serial: serial})
     }).then((resp) => resp.json().then((r) => {
         console.log(r);
         alert(`Registered '${r[item_id].name}' ${item_id}`);
@@ -84,10 +84,11 @@ const qr_callback_success = (item_id, _) => {
         }
     }
 
-    fetch(`/itemname/${item_id}`).then((resp) => resp.json().then((r) => {
+    fetch(`/itemdata/${item_id}`).then((resp) => resp.json().then((r) => {
         if (r.name === null) {
             const name = prompt(`Enter a name for ${item_id}:`);
-            register_name(item_id, name);
+            const serial = prompt(`Optional serial number for ${name}:`);
+            register_itemdata(item_id, name, serial);
         } else {
             register_item(item_id);
         }
