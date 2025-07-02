@@ -1,8 +1,11 @@
+import openpyxl
 import pandas as pd
 import json
 import os
 import time
-import openpyxl
+from datetime import datetime
+from openpyxl import Workbook
+from openpyxl.styles import Font
 
 
 class Inventory:
@@ -15,9 +18,7 @@ class Inventory:
         if os.path.exists(self.json_path):
             with open(self.json_path, "r") as f:
                 self.objects = json.loads(f.read())
-
-    def __del__(self):
-        self.save()
+        self.save_xlsx()
 
     def save(self):
         self.save_json()
@@ -28,7 +29,36 @@ class Inventory:
             f.write(json.dumps(self.objects, indent=4))
 
     def save_xlsx(self):
-        pass  # TODO
+        wb = Workbook()
+        ws = wb.active
+
+        if ws is None:
+            raise Exception("Workbook worksheet should not be None")
+
+        header = [
+            "Inventarliste BUW / VR",
+            f"Erstellt am {datetime.now().strftime("%d.%m.%Y")}",
+        ]
+        ws.append(header)
+        ws.append([])
+        ws["A1"].font = Font(bold=True)
+
+        columns = [
+            "Inventarnummer",
+            "Langbezeichnung",
+            "Fabriknummer",
+        ]
+        ws.append(columns)
+
+        for item_id, data in self.objects.items():
+            column = [
+                item_id,
+                data["name"],
+                data["serial"],
+            ]
+            ws.append(column)
+
+        wb.save("inventory.xlsx")
 
     def get_name(self, number):
         try:
@@ -69,7 +99,7 @@ class Inventory:
         self.objects[number] = {
             "name": name,
             "time_registered": time.time(),
-            "serial_no": serial,
+            "serial": serial,
         }
         print(f"Registered '{name}'")
         self.save()

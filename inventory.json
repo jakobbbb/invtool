@@ -887,76 +887,76 @@
     "1500980": {
         "name": "Workstation / BTO-System",
         "time_registered": 1751448532.9925942,
-        "serial_no": null
+        "serial": null
     },
     "1900934": {
         "name": "Monitor LG 32\" / 32UD59-B",
         "time_registered": 1751448832.274547,
-        "serial_no": "906NTDV2T266"
+        "serial": "906NTDV2T266"
     },
     "1701220": {
         "name": "Monitor / Asus / PB277Q 27 Zoll schwarz",
         "time_registered": 1751448901.8412776,
-        "serial_no": "H5LMTF035991"
+        "serial": "H5LMTF035991"
     },
     "1601154": {
         "name": "Superserver / SysGen / Supermicro SYS-6048R-E1CR60N Storage-Knoten",
         "time_registered": 1751448930.1200643,
-        "serial_no": "A0916,4748-04"
+        "serial": "A0916,4748-04"
     },
     "0502376": {
         "name": "Lese- und Arbeitstisch / 2000x800x720 tiefschwarz wei\u00df",
         "time_registered": 1751448960.1582587,
-        "serial_no": null
+        "serial": null
     },
     "1502019": {
         "name": "Monitor / Asus / PB279Q 27IN WLED",
         "time_registered": 1751448985.1699703,
-        "serial_no": "ECLMTF088197"
+        "serial": "ECLMTF088197"
     },
     "1201085": {
         "name": "Personalcomputer / Happyware",
         "time_registered": 1751449008.8877232,
-        "serial_no": null
+        "serial": null
     },
     "2200745": {
         "name": "Monitor / LG / 27UP650-W",
         "time_registered": 1751449018.72759,
-        "serial_no": "202NTBKAX621"
+        "serial": "202NTBKAX621"
     },
     "1002110": {
         "name": "Workstation / Happyware / BTO-System",
         "time_registered": 1751449044.5046947,
-        "serial_no": "HS1004192"
+        "serial": "HS1004192"
     },
     "0502372": {
         "name": "Lese- und Arbeitstisch / 2000x800x720 tiefschwarz wei\u00df",
         "time_registered": 1751449062.6162753,
-        "serial_no": null
+        "serial": null
     },
     "2300295": {
         "name": "Drehstuhl / Sedus / se:motion t\u00fcrkisblau",
         "time_registered": 1751449080.1230934,
-        "serial_no": null
+        "serial": null
     },
     "2301014": {
         "name": "Drehstuhl / Sedus / se:motion, harte Rollen, rotorange",
         "time_registered": 1751449105.6325288,
-        "serial_no": null
+        "serial": null
     },
     "2300303": {
         "name": "Drehstuhl / Sedus / se:motion rot",
         "time_registered": 1751449126.2672021,
-        "serial_no": null
+        "serial": null
     },
     "2301013": {
         "name": "Drehstuhl / Sedus / se:motion, harte Rollen, rotorange",
         "time_registered": 1751449151.1944902,
-        "serial_no": null
+        "serial": null
     },
     "2300305": {
         "name": "Drehstuhl / Sedus / se:motion rotorange",
         "time_registered": 1751449171.1680038,
-        "serial_no": null
+        "serial": null
     }
 }
