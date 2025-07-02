@@ -883,5 +883,10 @@
         "name": "Bewegungssensor / Microsoft / Xbox 360 Kinect",
         "time_registered": 1751298377.070962,
         "serial": "885370226034"
+    },
+    "1500980": {
+        "name": "Workstation / BTO-System",
+        "time_registered": 1751448532.9925942,
+        "serial_no": null
     }
 }
