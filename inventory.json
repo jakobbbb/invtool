@@ -1,710 +1,887 @@
 {
     "1901905": {
         "name": "Workstation / CENTURON / 10x3.5 GHz 128GB RAM",
-        "time_registered": 1751283284.9811628
+        "time_registered": 1751283284.9811628,
+        "serial": null
     },
     "0902834": {
         "name": "Ethernet Kamera / CCD 2456x2058 grau",
-        "time_registered": 1751285792.423165
+        "time_registered": 1751285792.423165,
+        "serial": "GH000526"
     },
     "0902835": {
         "name": "Objektiv / 5 Mega-Pixel",
-        "time_registered": 1751285822.6386685
+        "time_registered": 1751285822.6386685,
+        "serial": null
     },
     "1601178": {
         "name": "3D-Mouse / 3Dconnexion / SpaceNavigator",
-        "time_registered": 1751286040.695421
+        "time_registered": 1751286040.695421,
+        "serial": null
     },
     "2400351": {
         "name": "Monitor 27\" wei\u00df / LG 27UP85NP",
-        "time_registered": 1751286086.4393613
+        "time_registered": 1751286086.4393613,
+        "serial": null
     },
     "9902543": {
         "name": "Tischgestell+Platte / Eiermann / 1350x780x660 schwarz wei\u00df",
-        "time_registered": 1751286103.1885414
+        "time_registered": 1751286103.1885414,
+        "serial": null
     },
     "1601340": {
         "name": "3D-LED-Monitor / Asus / ROG Swift PG278QR",
-        "time_registered": 1751286166.2801692
+        "time_registered": 1751286166.2801692,
+        "serial": "GALMQS044722"
     },
     "2300294": {
         "name": "Drehstuhl / Sedus / se:motion t\u00fcrkisblau",
-        "time_registered": 1751286182.8709335
+        "time_registered": 1751286182.8709335,
+        "serial": null
     },
     "2300288": {
         "name": "Drehstuhl / Sedus / se:motion hellgrau",
-        "time_registered": 1751286201.1052556
+        "time_registered": 1751286201.1052556,
+        "serial": null
     },
     "2300298": {
         "name": "Drehstuhl / Sedus / se:motion dunkelblau",
-        "time_registered": 1751286218.9411626
+        "time_registered": 1751286218.9411626,
+        "serial": null
     },
     "2300306": {
         "name": "Drehstuhl / Sedus / se:motion rotorange",
-        "time_registered": 1751286229.6208072
+        "time_registered": 1751286229.6208072,
+        "serial": null
     },
     "2300290": {
         "name": "Drehstuhl / Sedus / se:motion dunkelgrau",
-        "time_registered": 1751286241.6140373
+        "time_registered": 1751286241.6140373,
+        "serial": null
     },
     "2300302": {
         "name": "Drehstuhl / Sedus / se:motion rot",
-        "time_registered": 1751286254.670592
+        "time_registered": 1751286254.670592,
+        "serial": null
     },
     "2301011": {
         "name": "Drehstuhl / Sedus / se:motion, harte Rollen, rot",
-        "time_registered": 1751286273.402581
+        "time_registered": 1751286273.402581,
+        "serial": null
     },
     "2301018": {
         "name": "Drehstuhl / Sedus / se:motion, harte Rollen, dunkelgrau",
-        "time_registered": 1751286289.2447145
+        "time_registered": 1751286289.2447145,
+        "serial": null
     },
     "2300310": {
         "name": "Drehstuhl / Sedus / se:motion k\u00f6nigsblau",
-        "time_registered": 1751286302.9161987
+        "time_registered": 1751286302.9161987,
+        "serial": null
     },
     "0601370": {
         "name": "Besprechungstisch / 140cm Durchmesser",
-        "time_registered": 1751286322.8633585
+        "time_registered": 1751286322.8633585,
+        "serial": null
     },
     "2301016": {
         "name": "Drehstuhl / Sedus / se:motion, harte Rollen, k\u00f6nigsblau",
-        "time_registered": 1751286388.9328032
+        "time_registered": 1751286388.9328032,
+        "serial": null
     },
     "2301012": {
         "name": "Drehstuhl / Sedus / se:motion, harte Rollen, rot",
-        "time_registered": 1751286401.2268949
+        "time_registered": 1751286401.2268949,
+        "serial": null
     },
     "2300296": {
         "name": "Drehstuhl / Sedus / se:motion t\u00fcrkisblau",
-        "time_registered": 1751286422.6620324
+        "time_registered": 1751286422.6620324,
+        "serial": null
     },
     "2300297": {
         "name": "Drehstuhl / Sedus / se:motion dunkelblau",
-        "time_registered": 1751286442.731686
+        "time_registered": 1751286442.731686,
+        "serial": null
     },
     "2300304": {
         "name": "Drehstuhl / Sedus / se:motion rot",
-        "time_registered": 1751286458.110043
+        "time_registered": 1751286458.110043,
+        "serial": null
     },
     "2300307": {
         "name": "Drehstuhl / Sedus / se:motion rotorange",
-        "time_registered": 1751286469.1439219
+        "time_registered": 1751286469.1439219,
+        "serial": null
     },
     "2300291": {
         "name": "Drehstuhl / Sedus / se:motion dunkelgrau",
-        "time_registered": 1751286493.4762764
+        "time_registered": 1751286493.4762764,
+        "serial": null
     },
     "2300292": {
         "name": "Drehstuhl / Sedus / se:motion dunkelgrau",
-        "time_registered": 1751286514.6924665
+        "time_registered": 1751286514.6924665,
+        "serial": null
     },
     "2301020": {
         "name": "Drehstuhl / Sedus / se:motion, harte Rollen, t\u00fcrkisblau",
-        "time_registered": 1751286524.843876
+        "time_registered": 1751286524.843876,
+        "serial": null
     },
     "2300289": {
         "name": "Drehstuhl / Sedus / se:motion dunkelgrau",
-        "time_registered": 1751286552.7906344
+        "time_registered": 1751286552.7906344,
+        "serial": null
     },
     "2300286": {
         "name": "Drehstuhl / Sedus / se:motion hellgrau",
-        "time_registered": 1751286569.1806242
+        "time_registered": 1751286569.1806242,
+        "serial": null
     },
     "2300299": {
         "name": "Drehstuhl / Sedus / se:motion dunkelblau",
-        "time_registered": 1751286600.6493301
+        "time_registered": 1751286600.6493301,
+        "serial": null
     },
     "2300287": {
         "name": "Drehstuhl / Sedus / se:motion hellgrau",
-        "time_registered": 1751286619.9995923
+        "time_registered": 1751286619.9995923,
+        "serial": null
     },
     "2301017": {
         "name": "Drehstuhl / Sedus / se:motion, harte Rollen, dunkelgrau",
-        "time_registered": 1751286640.9300487
+        "time_registered": 1751286640.9300487,
+        "serial": null
     },
     "2300301": {
         "name": "Drehstuhl / Sedus / se:motion rot",
-        "time_registered": 1751286650.2318814
+        "time_registered": 1751286650.2318814,
+        "serial": null
     },
     "2401760": {
         "name": "Meta Quest 3 #53",
-        "time_registered": 1751287275.507747
+        "time_registered": 1751287275.507747,
+        "serial": null
     },
     "9700329": {
         "name": "Whiteboard mit Rollen",
-        "time_registered": 1751287402.2225993
+        "time_registered": 1751287402.2225993,
+        "serial": null
     },
     "2302202": {
         "name": "TV Samsung / 8K 85\" / QE85QN800CT",
-        "time_registered": 1751287611.3604288
+        "time_registered": 1751287611.3604288,
+        "serial": null
     },
     "2302196": {
         "name": "TV St\u00e4nder mit Rollen f\u00fcr TV Samsung 85\" 8K",
-        "time_registered": 1751287675.4838862
+        "time_registered": 1751287675.4838862,
+        "serial": null
     },
     "2300308": {
         "name": "Drehstuhl / Sedus / se:motion rotorange",
-        "time_registered": 1751287762.8111868
+        "time_registered": 1751287762.8111868,
+        "serial": null
     },
     "1002340": {
         "name": "Monitor / DELL / 27 Zoll",
-        "time_registered": 1751288575.4599583
+        "time_registered": 1751288575.4599583,
+        "serial": "59ZP1L1"
     },
     "1701662": {
         "name": "Netzwerk-Switch / ART / Netgear-Switch PoE+",
-        "time_registered": 1751288606.9026933
+        "time_registered": 1751288606.9026933,
+        "serial": "3B2159G0003B"
     },
     "1701672": {
         "name": "Controller / ART",
-        "time_registered": 1751288632.500258
+        "time_registered": 1751288632.500258,
+        "serial": "301734005"
     },
     "0800446": {
         "name": "Kalibrierset / A. R. T. Advanced Realtime Tracking GmbH /",
-        "time_registered": 1751288681.7272396
+        "time_registered": 1751288681.7272396,
+        "serial": null
     },
     "0201261": {
         "name": "Switch / NETGEAR /  ",
-        "time_registered": 1751288763.5600817
+        "time_registered": 1751288763.5600817,
+        "serial": null
     },
     "0200028": {
         "name": "Boxen / 1 Paar",
-        "time_registered": 1751288801.8829987
+        "time_registered": 1751288801.8829987,
+        "serial": null
     },
     "1901903": {
         "name": "Workstation / CENTURON / 10x3.5 GHz 128GB RAM",
-        "time_registered": 1751290524.8977408
+        "time_registered": 1751290524.8977408,
+        "serial": null
     },
     "1300808": {
         "name": "mobiles Klimager\u00e4t",
-        "time_registered": 1751290636.1396654
+        "time_registered": 1751290636.1396654,
+        "serial": null
     },
     "1002341": {
         "name": "Monitor / DELL / 27 Zoll",
-        "time_registered": 1751290664.4722328
+        "time_registered": 1751290664.4722328,
+        "serial": "59YP1L1"
     },
     "1502189": {
         "name": "GPU-Server / Supermicro / Intel Xeon E5-2687W v3",
-        "time_registered": 1751290723.3818843
+        "time_registered": 1751290723.3818843,
+        "serial": "201604220030"
     },
     "1800207": {
         "name": "Server / SysGen / SYS-7049GP-TRT Supermicro",
-        "time_registered": 1751290799.4804335
+        "time_registered": 1751290799.4804335,
+        "serial": "A1217.9431-08"
     },
     "1901901": {
         "name": "Workstation / CENTURON / 10x3.5 GHz 128GB RAM",
-        "time_registered": 1751290808.3379476
+        "time_registered": 1751290808.3379476,
+        "serial": null
     },
     "1900936": {
         "name": "LG Monitor 32UD59",
-        "time_registered": 1751290858.4563046
+        "time_registered": 1751290858.4563046,
+        "serial": null
     },
     "1601337": {
         "name": "CPU-Server / Strato / 4500-X2ZA Dual-Xeon",
-        "time_registered": 1751290897.3623562
+        "time_registered": 1751290897.3623562,
+        "serial": "RSXZ83000-8166"
     },
     "1002107": {
         "name": "Workstation / Happyware / BTO-System",
-        "time_registered": 1751291085.0105278
+        "time_registered": 1751291085.0105278,
+        "serial": "HS1004189"
     },
     "1500981": {
         "name": "Workstation / BTO-System",
-        "time_registered": 1751291093.747583
+        "time_registered": 1751291093.747583,
+        "serial": null
     },
     "1601156": {
         "name": "SuperWorkstation / SysGen / Supermicro SYS-4028GR-TRT GPU-Knoten",
-        "time_registered": 1751291113.204493
+        "time_registered": 1751291113.204493,
+        "serial": "A0916,4748-01"
     },
     "2200748": {
         "name": "Monitor / LG / 27UP650-W",
-        "time_registered": 1751291150.2818763
+        "time_registered": 1751291150.2818763,
+        "serial": "202NTYWAX614"
     },
     "1800206": {
         "name": "Server / SysGen / SYS-7049GP-TRT Supermicro",
-        "time_registered": 1751291162.7038686
+        "time_registered": 1751291162.7038686,
+        "serial": "A1217.9431-07"
     },
     "1800208": {
         "name": "Server / SysGen / Supermicro GPU Super",
-        "time_registered": 1751291187.8508754
+        "time_registered": 1751291187.8508754,
+        "serial": "A1217.6431-09"
     },
     "1502208": {
         "name": "Workstation / Supermicro / SuperChassis 732D4-903B",
-        "time_registered": 1751291250.7379272
+        "time_registered": 1751291250.7379272,
+        "serial": "P903QAF16E27002 am Netzteil"
     },
     "1501263": {
         "name": "3D Monitor / Asus / ROG Swift PG278Q 27 Zoll",
-        "time_registered": 1751291301.433195
+        "time_registered": 1751291301.433195,
+        "serial": "F5LMQS090654"
     },
     "1501419": {
         "name": "Monitor / ACER / XB270HU  LED 27Zoll",
-        "time_registered": 1751291350.4824824
+        "time_registered": 1751291350.4824824,
+        "serial": "MMT1CEE001524046764200"
     },
     "1701222": {
         "name": "Monitor / Asus / 27 Zoll PB277Q schwarz",
-        "time_registered": 1751291370.9494882
+        "time_registered": 1751291370.9494882,
+        "serial": "H5LMTF035994"
     },
     "2302201": {
         "name": "LG Monitor 27UP85NP - W",
-        "time_registered": 1751291420.851377
+        "time_registered": 1751291420.851377,
+        "serial": null
     },
     "1500979": {
         "name": "Workstation /  BTO-System",
-        "time_registered": 1751291459.2053196
+        "time_registered": 1751291459.2053196,
+        "serial": null
     },
     "1800200": {
         "name": "Workstation / SysGen / Supermicro BTO Workstation",
-        "time_registered": 1751291480.255657
+        "time_registered": 1751291480.255657,
+        "serial": "A1217.6431-01"
     },
     "1800204": {
         "name": "Workstation / SysGen / Supermicro BTO Workstation",
-        "time_registered": 1751291546.581754
+        "time_registered": 1751291546.581754,
+        "serial": "A1217.6431-05"
     },
     "1800201": {
         "name": "Workstation / SysGen / Supermicro BTO Workstation",
-        "time_registered": 1751291559.2326338
+        "time_registered": 1751291559.2326338,
+        "serial": "A1217.6431-02"
     },
     "1700173": {
         "name": "Monitor / AOC / U2777PQU 27 Zoll TFT Display",
-        "time_registered": 1751291574.6521544
+        "time_registered": 1751291574.6521544,
+        "serial": "AJKGB9A000092"
     },
     "0900421": {
         "name": "Monitor / Samsung / 24 Zoll",
-        "time_registered": 1751291611.7061813
+        "time_registered": 1751291611.7061813,
+        "serial": "KI24H9XS109499"
     },
     "1700355": {
         "name": "SuperWorkstation + 2 Grafikkarte / SysGen / SUPERMICRO SYS-5038A-i",
-        "time_registered": 1751291625.3207924
+        "time_registered": 1751291625.3207924,
+        "serial": "A1216.5745-04"
     },
     "2200744": {
         "name": "Monitor / LG / 27UP650-W",
-        "time_registered": 1751291638.413186
+        "time_registered": 1751291638.413186,
+        "serial": "201NTDV5J522"
     },
     "1502195": {
         "name": "Workstation / Supermicro / Intel Xeon E5-1650 v3",
-        "time_registered": 1751291667.70724
+        "time_registered": 1751291667.70724,
+        "serial": "201604140024"
     },
     "0890023": {
         "name": "Monitor / SAMSUNG / SyncMaster 245B",
-        "time_registered": 1751291683.6940644
+        "time_registered": 1751291683.6940644,
+        "serial": null
     },
     "1201086": {
         "name": "Personalcomputer / Happyware",
-        "time_registered": 1751291687.1796088
+        "time_registered": 1751291687.1796088,
+        "serial": null
     },
     "1502192": {
         "name": "Workstation / Supermicro / Intel Xeon E5-1650 v3",
-        "time_registered": 1751291705.1113036
+        "time_registered": 1751291705.1113036,
+        "serial": "201604140021"
     },
     "0502380": {
         "name": "Lese- und Arbeitstisch / 2000x800x720 tiefschwarz wei\u00df",
-        "time_registered": 1751291713.3760436
+        "time_registered": 1751291713.3760436,
+        "serial": null
     },
     "0700656": {
         "name": "Flachbildschirm / Samsung / L 305 T",
-        "time_registered": 1751291728.2782667
+        "time_registered": 1751291728.2782667,
+        "serial": "HU3OHS5P400537"
     },
     "1901902": {
         "name": "Workstation / CENTURON / 10x3.5 GHz 128GB RAM",
-        "time_registered": 1751291732.6016068
+        "time_registered": 1751291732.6016068,
+        "serial": null
     },
     "1002338": {
         "name": "Monitor / DELL / 27 Zoll",
-        "time_registered": 1751291749.92314
+        "time_registered": 1751291749.92314,
+        "serial": "5B0P1L1"
     },
     "1502194": {
         "name": "Workstation / Supermicro / Intel Xeon E5-1650 v3",
-        "time_registered": 1751291787.222993
+        "time_registered": 1751291787.222993,
+        "serial": "201604140023"
     },
     "1401684": {
         "name": "Monitor / DELL / UltraSharp U2713H LED 69cm 27Zoll black",
-        "time_registered": 1751291867.4662988
+        "time_registered": 1751291867.4662988,
+        "serial": "CN-07JNY57-4445-463-762L"
     },
     "0902569": {
         "name": "Schreibtisch wei\u00df mit Gestell schwarz / Eiermann",
-        "time_registered": 1751291943.2593122
+        "time_registered": 1751291943.2593122,
+        "serial": null
     },
     "0290055": {
         "name": "Seminartisch / braun",
-        "time_registered": 1751291983.8630576
+        "time_registered": 1751291983.8630576,
+        "serial": null
     },
     "1401683": {
         "name": "Monitor / DELL / UltraSharp U2713H LED 69cm 27Zoll black",
-        "time_registered": 1751292136.4027607
+        "time_registered": 1751292136.4027607,
+        "serial": "CN-07JNY5-74445-463-782L"
     },
     "9901423": {
         "name": "Tisch grau",
-        "time_registered": 1751292138.749282
+        "time_registered": 1751292138.749282,
+        "serial": null
     },
     "2001844": {
         "name": "VR-Brille / Oculus / Quest 2 256GB",
-        "time_registered": 1751292170.6643023
+        "time_registered": 1751292170.6643023,
+        "serial": "1WUVR4F2930375"
     },
     "9801705": {
         "name": "Tisch grau gro\u00df ",
-        "time_registered": 1751292259.043998
+        "time_registered": 1751292259.043998,
+        "serial": null
     },
     "0502373": {
         "name": "Lese- und Arbeitstisch / 2000x800x720 tiefschwarz wei\u00df",
-        "time_registered": 1751292267.2986834
+        "time_registered": 1751292267.2986834,
+        "serial": null
     },
     "0502379": {
         "name": "Lese- und Arbeitstisch / 2000x800x720 tiefschwarz wei\u00df",
-        "time_registered": 1751292533.8913672
+        "time_registered": 1751292533.8913672,
+        "serial": null
     },
     "0502375": {
         "name": "Lese- und Arbeitstisch / 2000x800x720 tiefschwarz wei\u00df",
-        "time_registered": 1751292568.7798088
+        "time_registered": 1751292568.7798088,
+        "serial": null
     },
     "0502377": {
         "name": "Lese- und Arbeitstisch / 2000x800x720 tiefschwarz wei\u00df",
-        "time_registered": 1751292591.8325584
+        "time_registered": 1751292591.8325584,
+        "serial": null
     },
     "2200533": {
         "name": "Stahlwerk Gabel-Hubwagen",
-        "time_registered": 1751292761.38173
+        "time_registered": 1751292761.38173,
+        "serial": null
     },
     "1801117": {
         "name": "Hebeb\u00fchne / Mammut LT3HHM",
-        "time_registered": 1751292993.5328922
+        "time_registered": 1751292993.5328922,
+        "serial": null
     },
     "2400892": {
         "name": "Workstation dubaro / Glasgeh\u00e4use, RTX 4090",
-        "time_registered": 1751293067.912796
+        "time_registered": 1751293067.912796,
+        "serial": null
     },
     "2400894": {
         "name": "Workstation dubaro / Glasgeh\u00e4use, RTX 4090",
-        "time_registered": 1751293162.9473393
+        "time_registered": 1751293162.9473393,
+        "serial": null
     },
     "1501054": {
         "name": "Kalibrierset Standard / Room calibration set Standard",
-        "time_registered": 1751293170.968918
+        "time_registered": 1751293170.968918,
+        "serial": null
     },
     "1502191": {
         "name": "GPU-Server / Supermicro / Intel Xeon E5-2687W v3",
-        "time_registered": 1751293233.7344594
+        "time_registered": 1751293233.7344594,
+        "serial": "201604220028"
     },
     "1500982": {
         "name": "CPU-Server / BTO-System",
-        "time_registered": 1751293245.3726757
+        "time_registered": 1751293245.3726757,
+        "serial": "C747OKEO3MK0022 -Ger\u00e4t"
     },
     "1004265": {
         "name": "Serverschrank / 600x24HEx600",
-        "time_registered": 1751293266.7631738
+        "time_registered": 1751293266.7631738,
+        "serial": null
     },
     "1701666": {
         "name": "Fingertrackingsystem 2 / ART / Tactile",
-        "time_registered": 1751293276.5244653
+        "time_registered": 1751293276.5244653,
+        "serial": "0749"
     },
     "1701663": {
         "name": "Raumkalibrierset 710 / ART",
-        "time_registered": 1751293404.096765
+        "time_registered": 1751293404.096765,
+        "serial": null
     },
     "2302012": {
         "name": "Motorheber hydraulisch rot / engine crane 500kg / SX0101-4",
-        "time_registered": 1751293532.1567013
+        "time_registered": 1751293532.1567013,
+        "serial": null
     },
     "0803057": {
         "name": "Stewart Filmscreen ATM3M200DFS15",
-        "time_registered": 1751293544.7697906
+        "time_registered": 1751293544.7697906,
+        "serial": null
     },
     "2200528": {
         "name": "Plattformwagen, blau, pro-bau-tec 14021",
-        "time_registered": 1751293839.9154742
+        "time_registered": 1751293839.9154742,
+        "serial": null
     },
     "1901849": {
         "name": "Trackingmodul / Microsoft / Azure Kinect DK Developer Kit",
-        "time_registered": 1751294003.8767376
+        "time_registered": 1751294003.8767376,
+        "serial": null
     },
     "1701656": {
         "name": "Trackingsystem A / ART / Arttrack5 inkl. Zubeh\u00f6r/f=3.5mm",
-        "time_registered": 1751294028.8872516
+        "time_registered": 1751294028.8872516,
+        "serial": "814"
     },
     "1701649": {
         "name": "Trackingsystem A / ART / Arttrack5 inkl. Zubeh\u00f6r/f=3.5mm",
-        "time_registered": 1751294112.6391094
+        "time_registered": 1751294112.6391094,
+        "serial": "807"
     },
     "1901847": {
         "name": "Trackingmodul / Microsoft / Azure Kinect DK Developer Kit",
-        "time_registered": 1751294114.7277274
+        "time_registered": 1751294114.7277274,
+        "serial": null
     },
     "1901846": {
         "name": "Trackingmodul / Microsoft / Azure Kinect DK Developer Kit",
-        "time_registered": 1751294162.8070393
+        "time_registered": 1751294162.8070393,
+        "serial": null
     },
     "1701651": {
         "name": "Trackingsystem A / ART / Arttrack5 inkl. Zubeh\u00f6r/f=3.5mm",
-        "time_registered": 1751294209.5677109
+        "time_registered": 1751294209.5677109,
+        "serial": "809"
     },
     "1901844": {
         "name": "Trackingmodul / Microsoft / Azure Kinect DK Developer Kit",
-        "time_registered": 1751294215.9065127
+        "time_registered": 1751294215.9065127,
+        "serial": null
     },
     "1701655": {
         "name": "Trackingsystem A / ART / Arttrack5 inkl. Zubeh\u00f6r/f=3.5mm",
-        "time_registered": 1751294249.8411572
+        "time_registered": 1751294249.8411572,
+        "serial": "813"
     },
     "1901850": {
         "name": "Trackingmodul / Microsoft / Azure Kinect DK Developer Kit",
-        "time_registered": 1751294260.8584461
+        "time_registered": 1751294260.8584461,
+        "serial": null
     },
     "1701668": {
         "name": "Trackingsystem B / ART / Arttrack5 inkl. Zubeh\u00f6r/f=3.5mm",
-        "time_registered": 1751294283.700999
+        "time_registered": 1751294283.700999,
+        "serial": "820"
     },
     "1901843": {
         "name": "Trackingmodul / Microsoft / Azure Kinect DK Developer Kit",
-        "time_registered": 1751294307.9476867
+        "time_registered": 1751294307.9476867,
+        "serial": null
     },
     "1501124": {
         "name": "Trackingkamera incl. accessory / Arttracks5 f=3,5mm",
-        "time_registered": 1751294308.9401612
+        "time_registered": 1751294308.9401612,
+        "serial": "218"
     },
     "1701658": {
         "name": "Trackingsystem A / ART / Arttrack5 inkl. Zubeh\u00f6r/f=3.5mm",
-        "time_registered": 1751294332.4322596
+        "time_registered": 1751294332.4322596,
+        "serial": "816"
     },
     "1901852": {
         "name": "Trackingmodul / Microsoft / Azure Kinect DK Developer Kit",
-        "time_registered": 1751294356.6937215
+        "time_registered": 1751294356.6937215,
+        "serial": null
     },
     "1701645": {
         "name": "Trackingsystem A / ART / Arttrack5 inkl. Zubeh\u00f6r/f=3.5mm",
-        "time_registered": 1751294371.7463355
+        "time_registered": 1751294371.7463355,
+        "serial": "803"
     },
     "1701657": {
         "name": "Trackingsystem A / ART / Arttrack5 inkl. Zubeh\u00f6r/f=3.5mm",
-        "time_registered": 1751294439.6085272
+        "time_registered": 1751294439.6085272,
+        "serial": "815"
     },
     "1701654": {
         "name": "Trackingsystem A / ART / Arttrack5 inkl. Zubeh\u00f6r/f=3.5mm",
-        "time_registered": 1751294483.4812355
+        "time_registered": 1751294483.4812355,
+        "serial": "812"
     },
     "1701667": {
         "name": "Trackingsystem B / ART / Arttrack5 inkl. Zubeh\u00f6r/f=3.5mm",
-        "time_registered": 1751294537.4792802
+        "time_registered": 1751294537.4792802,
+        "serial": "819"
     },
     "1501119": {
         "name": "Trackingkamera incl. accessory / Arttracks5 f=3,5mm",
-        "time_registered": 1751294579.6030827
+        "time_registered": 1751294579.6030827,
+        "serial": "213"
     },
     "1701660": {
         "name": "Trackingsystem A / ART / Arttrack5 inkl. Zubeh\u00f6r/f=3.5mm",
-        "time_registered": 1751294643.1968524
+        "time_registered": 1751294643.1968524,
+        "serial": "818"
     },
     "1701644": {
         "name": "Trackingsystem A / ART / Arttrack5 inkl. Zubeh\u00f6r/f=3.5mm",
-        "time_registered": 1751294740.5713966
+        "time_registered": 1751294740.5713966,
+        "serial": "802"
     },
     "1701652": {
         "name": "Trackingsystem A / ART / Arttrack5 inkl. Zubeh\u00f6r/f=3.5mm",
-        "time_registered": 1751294788.1843207
+        "time_registered": 1751294788.1843207,
+        "serial": "810"
     },
     "2001709": {
         "name": "digitales kontaktnachverfolgungsger\u00e4t BUW-TOR-017 ",
-        "time_registered": 1751294836.7202735
+        "time_registered": 1751294836.7202735,
+        "serial": null
     },
     "2300240": {
         "name": "3D-Brille / Digital Projection / 3D Glasses Edge High Speed + Tracker + RF Ermitter",
-        "time_registered": 1751294854.677479
+        "time_registered": 1751294854.677479,
+        "serial": "14100035"
     },
     "0400610": {
         "name": "Analog-Digital Oszilloskop / HM",
-        "time_registered": 1751294859.1629193
+        "time_registered": 1751294859.1629193,
+        "serial": null
     },
     "0102372": {
         "name": "Flachbildschirm / SHARP / TFT LCD 16 Zoll",
-        "time_registered": 1751294967.3137002
+        "time_registered": 1751294967.3137002,
+        "serial": null
     },
     "0102375": {
         "name": "Flachbildschirm / SHARP / TFT LCD 16 Zoll",
-        "time_registered": 1751295012.6007795
+        "time_registered": 1751295012.6007795,
+        "serial": null
     },
     "1701673": {
         "name": "Raumkalibrierset / ART / Standard",
-        "time_registered": 1751295071.4602091
+        "time_registered": 1751295071.4602091,
+        "serial": null
     },
     "1701650": {
         "name": "Trackingsystem A / ART / Arttrack5 inkl. Zubeh\u00f6r/f=3.5mm",
-        "time_registered": 1751295098.5599
+        "time_registered": 1751295098.5599,
+        "serial": "808"
     },
     "1701670": {
         "name": "Trackingsystem B / ART / Arttrack5 inkl. Zubeh\u00f6r/f=3.5mm",
-        "time_registered": 1751295107.9910107
+        "time_registered": 1751295107.9910107,
+        "serial": "822"
     },
     "1701646": {
         "name": "Trackingsystem A / ART / Arttrack5 inkl. Zubeh\u00f6r/f=3.5mm",
-        "time_registered": 1751295119.2536163
+        "time_registered": 1751295119.2536163,
+        "serial": "804"
     },
     "1701671": {
         "name": "Trackingsystem B / ART / Arttrack5 inkl. Zubeh\u00f6r/f=3.5mm",
-        "time_registered": 1751295139.3088062
+        "time_registered": 1751295139.3088062,
+        "serial": "823"
     },
     "1701669": {
         "name": "Trackingsystem B / ART / Arttrack5 inkl. Zubeh\u00f6r/f=3.5mm",
-        "time_registered": 1751295145.5623624
+        "time_registered": 1751295145.5623624,
+        "serial": "821"
     },
     "1501122": {
         "name": "Trackingkamera incl. accessory / Arttracks5 f=3,5mm",
-        "time_registered": 1751295158.1228158
+        "time_registered": 1751295158.1228158,
+        "serial": "216"
     },
     "1501121": {
         "name": "Trackingkamera incl. accessory / Arttracks5 f=3,5mm",
-        "time_registered": 1751295175.5033548
+        "time_registered": 1751295175.5033548,
+        "serial": "215"
     },
     "1501049": {
         "name": "Trackingkamera  incl. accessory / ARTTRACK5 f=3,5mm m. neuen ART Controller",
-        "time_registered": 1751295398.2792826
+        "time_registered": 1751295398.2792826,
+        "serial": "198"
     },
     "1501048": {
         "name": "Trackingkamera  incl. accessory / ARTTRACK5 f=3,5mm m. neuen ART Controller",
-        "time_registered": 1751295433.18901
+        "time_registered": 1751295433.18901,
+        "serial": "197"
     },
     "2300236": {
         "name": "3D-Brille / Digital Projection / 3D Glasses Edge High Speed + Tracker + RF Ermitter",
-        "time_registered": 1751295454.7275245
+        "time_registered": 1751295454.7275245,
+        "serial": "14100009"
     },
     "1501050": {
         "name": "Trackingkamera  incl. accessory / ARTTRACK5 f=3,5mm m. neuen ART Controller",
-        "time_registered": 1751295466.850289
+        "time_registered": 1751295466.850289,
+        "serial": "199"
     },
     "1501126": {
         "name": "Trackingkamera incl. accessory / Arttracks5 f=3,5mm",
-        "time_registered": 1751295487.4153345
+        "time_registered": 1751295487.4153345,
+        "serial": "220"
     },
     "1501115": {
         "name": "Trackingkamera incl. accessory / Arttracks5 f=4,5mm",
-        "time_registered": 1751295565.3192825
+        "time_registered": 1751295565.3192825,
+        "serial": "224"
     },
     "1501113": {
         "name": "Trackingkamera incl. accessory / Arttracks5 f=4,5mm",
-        "time_registered": 1751295653.7398303
+        "time_registered": 1751295653.7398303,
+        "serial": "222"
     },
     "1501051": {
         "name": "ART-Controller incl. accessories / kompatibel zu ARTTRACK1/2/3",
-        "time_registered": 1751295688.013134
+        "time_registered": 1751295688.013134,
+        "serial": "301511021"
     },
     "1701659": {
         "name": "Trackingsystem A / ART / Arttrack5 inkl. Zubeh\u00f6r/f=3.5mm",
-        "time_registered": 1751295709.5640202
+        "time_registered": 1751295709.5640202,
+        "serial": "817"
     },
     "1701653": {
         "name": "Trackingsystem A / ART / Arttrack5 inkl. Zubeh\u00f6r/f=3.5mm",
-        "time_registered": 1751295763.6381073
+        "time_registered": 1751295763.6381073,
+        "serial": "811"
     },
     "1701661": {
         "name": "Controller / ART",
-        "time_registered": 1751295883.0511842
+        "time_registered": 1751295883.0511842,
+        "serial": "301734004"
     },
     "1800210": {
         "name": "Server / SysGen / SYS-4028GR-TRT2 Supermicro SuperServer",
-        "time_registered": 1751296260.8487437
+        "time_registered": 1751296260.8487437,
+        "serial": "A1217.6431-11"
     },
     "1800209": {
         "name": "Server / SysGen / SYS-4028GR-TRT2/Supermicro SuperServer",
-        "time_registered": 1751296297.1692607
+        "time_registered": 1751296297.1692607,
+        "serial": "A1217.6431-10"
     },
     "1200854": {
         "name": "Bewegungssensor / Microsoft / Xbox 360 Kinect",
-        "time_registered": 1751296669.924057
+        "time_registered": 1751296669.924057,
+        "serial": "885370226034"
     },
     "1501725": {
         "name": "Sensor / Microsoft / MS Xbox One Kinect",
-        "time_registered": 1751296745.2937284
+        "time_registered": 1751296745.2937284,
+        "serial": "012086450647"
     },
     "1200853": {
         "name": "Bewegungssensor / Microsoft / Xbox 360 Kinect",
-        "time_registered": 1751296786.2897205
+        "time_registered": 1751296786.2897205,
+        "serial": "885370226034"
     },
     "0900461": {
         "name": "Beamer / Canon / XEED WUX10",
-        "time_registered": 1751296814.5088074
+        "time_registered": 1751296814.5088074,
+        "serial": "GWY00011A"
     },
     "0900365": {
         "name": "Beamer / Canon / XEED WUX10",
-        "time_registered": 1751296860.335464
+        "time_registered": 1751296860.335464,
+        "serial": "GWZ00281A"
     },
     "1101256": {
         "name": "Alu-Box 80 L / Enders / 69,4x45,7x31,5cm",
-        "time_registered": 1751297043.1829443
+        "time_registered": 1751297043.1829443,
+        "serial": null
     },
     "1002968": {
         "name": "3D-Geometriescanner / Mikroscan 3D / MicroScribe 6G2LX",
-        "time_registered": 1751297131.8965015
+        "time_registered": 1751297131.8965015,
+        "serial": "1010937"
     },
     "1501726": {
         "name": "Sensor / Microsoft / MS Xbox One Kinect",
-        "time_registered": 1751297321.8490639
+        "time_registered": 1751297321.8490639,
+        "serial": "012126250647"
     },
     "1501727": {
         "name": "Sensor / Microsoft / MS Xbox One Kinect",
-        "time_registered": 1751297373.969056
+        "time_registered": 1751297373.969056,
+        "serial": "016215650647"
     },
     "1301573": {
         "name": "3D-Kamera Kinect / Microsoft / Direct MS 220 V PSU",
-        "time_registered": 1751297445.8411353
+        "time_registered": 1751297445.8411353,
+        "serial": null
     },
     "1301572": {
         "name": "3D-Kamera Kinect / Microsoft / Direct MS 220 V PSU",
-        "time_registered": 1751297483.6931746
+        "time_registered": 1751297483.6931746,
+        "serial": null
     },
     "1601115": {
         "name": "Sensor / Microsoft / MS Xbox One Kinect",
-        "time_registered": 1751297568.9971912
+        "time_registered": 1751297568.9971912,
+        "serial": "000901461347"
     },
     "0400325": {
         "name": "Hei\u00dfluftgebl\u00e4se",
-        "time_registered": 1751297836.8211675
+        "time_registered": 1751297836.8211675,
+        "serial": null
     },
     "1201492": {
         "name": "Sensor / Microsoft / X3 Kinect",
-        "time_registered": 1751297943.5880587
+        "time_registered": 1751297943.5880587,
+        "serial": null
     },
     "1101075": {
         "name": "Bewegungssteuerung / Xbox 360",
-        "time_registered": 1751298056.3474498
+        "time_registered": 1751298056.3474498,
+        "serial": "089572405235"
     },
     "1200862": {
         "name": "Bewegungssensor / Microsoft / X3 Kinect",
-        "time_registered": 1751298085.0260086
+        "time_registered": 1751298085.0260086,
+        "serial": "885370371789"
     },
     "1101074": {
         "name": "Bewegungssteuerung / Xbox 360",
-        "time_registered": 1751298111.8989644
+        "time_registered": 1751298111.8989644,
+        "serial": "070118405235"
     },
     "1200857": {
         "name": "Bewegungssensor / Microsoft / Xbox 360 Kinect",
-        "time_registered": 1751298141.5610855
+        "time_registered": 1751298141.5610855,
+        "serial": "885370226034"
     },
     "1101077": {
         "name": "Bewegungssteuerung / Xbox 360",
-        "time_registered": 1751298163.0106657
+        "time_registered": 1751298163.0106657,
+        "serial": "089608405235"
     },
     "1200855": {
         "name": "Bewegungssensor / Microsoft / Xbox 360 Kinect",
-        "time_registered": 1751298183.3717651
+        "time_registered": 1751298183.3717651,
+        "serial": "885370226034"
     },
     "1201491": {
         "name": "Sensor / Microsoft / X3 Kinect",
-        "time_registered": 1751298201.6221929
+        "time_registered": 1751298201.6221929,
+        "serial": null
     },
     "1004530": {
         "name": "Bewegungssteuerung / Xbox 360",
-        "time_registered": 1751298247.8550093
+        "time_registered": 1751298247.8550093,
+        "serial": "461305204335"
     },
     "1200858": {
         "name": "Bewegungssensor / Microsoft / Xbox 360 Kinect",
-        "time_registered": 1751298267.0814915
+        "time_registered": 1751298267.0814915,
+        "serial": "885370226034"
     },
     "1201490": {
         "name": "Sensor / Microsoft / X3 Kinect",
-        "time_registered": 1751298290.8055186
+        "time_registered": 1751298290.8055186,
+        "serial": null
     },
     "1101076": {
         "name": "Bewegungssteuerung / Xbox 360",
-        "time_registered": 1751298349.8921633
+        "time_registered": 1751298349.8921633,
+        "serial": "089606605235"
     },
     "1200856": {
         "name": "Bewegungssensor / Microsoft / Xbox 360 Kinect",
-        "time_registered": 1751298377.070962
+        "time_registered": 1751298377.070962,
+        "serial": "885370226034"
     }
 }

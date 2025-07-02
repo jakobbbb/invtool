@@ -34,7 +34,20 @@ class Inventory:
                 return self.objects[number]["name"]
             return None
 
-    def register_object(self, number, name=None):
+    def get_serial(self, number):
+        try:
+            serial = str(
+                self.old[self.old["Unnamed: 1"] == number][
+                    "Unnamed: 4"
+                ].values[0]
+            )
+            return serial if serial != "nan" else None
+        except IndexError:
+            if number in self.objects.keys():
+                return self.objects[number]["serial"]
+            return None
+
+    def register_object(self, number, name=None, serial=None):
         if number in self.objects.keys():
             print(f"Already registered {number}!")
             return
@@ -42,9 +55,13 @@ class Inventory:
         if name is None:
             name = self.get_name(number)
 
+        if serial is None:
+            serial = self.get_serial(number)
+
         self.objects[number] = {
             "name": name,
             "time_registered": time.time(),
+            "serial_no": serial,
         }
         print(f"Registered '{name}'")
         self.save()
