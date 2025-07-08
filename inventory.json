@@ -958,5 +958,10 @@
         "name": "Drehstuhl / Sedus / se:motion rotorange",
         "time_registered": 1751449171.1680038,
         "serial": null
+    },
+    "2202036": {
+        "name": "Leinwand / Celexon Tripod Screen ",
+        "time_registered": 1751982125.5330806,
+        "serial": "C530C01605"
     }
 }
