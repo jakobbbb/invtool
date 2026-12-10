@@ -15,6 +15,11 @@ are read from
 `BUW VR Inventar 43305000 - 20-10-2023.xlsx`, which must be placed at
 the project root, i.e. the same directory as this README file.
 
+> [!NOTE]
+> That is, you will likely want to supply your own pre-existing
+> inventory spreadsheet here.  You will have to adapt `inventory.py`
+> accordingly.
+
 ## setup
 
 Just run `make`.  This will generate a self-signed cert and start the
